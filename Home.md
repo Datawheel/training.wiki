@@ -4,7 +4,7 @@ Este wiki es la principal fuente de documentación para los desarrolladores que 
 
 ##  Navegación rápida 
 
-### Acerca de las plataformas de Datawheel 
+### Acerca de las plataformas
 
 ### Manuales
 
