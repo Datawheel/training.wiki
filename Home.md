@@ -2,14 +2,7 @@ Bienvenido a training-wiki, espacio para documentación y entrenamiento de las h
 
 Este wiki es la principal fuente de documentación para los desarrolladores que trabajan en (o contribuyen a) crear las plataformas de Datawheel. Si esta es la primera ocasión que escuchas sobre las plataformas desarrolladas por Datawheel, te recomendamos comenzar explorando los siguientes sitios: [DataUSA](https://datausa.io), [OEC ](https://oec.world), [DataMexico](https://datamexico.org). 
 
-** Navegación rápida 
-
-|*** Acerca de las plataformas| *** Manuales | ***  Documentación |
-|Presentamos las plataformas de Datawheel: porqué las construimos y para qué sirven|Guías paso a paso para el uso de Tesseract UI y el CMS|Documentación detallada sobre el proceso de integración, distribución y visualización de datos|
-
-will appear as a table with two rows and three columns. Additionally, 
-
-|one|two|three|
+##  Navegación rápida 
 
 ### Acerca de las plataformas
 Presentamos las plataformas de Datawheel: porqué las construimos y para qué sirven 
