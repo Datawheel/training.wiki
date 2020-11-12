@@ -4,11 +4,12 @@ Este wiki es la principal fuente de documentación para los desarrolladores que 
 
 ##  Navegación rápida 
 
-### Acerca de las plataformas
+### **Acerca de las plataformas**
+
 Presentamos las plataformas de Datawheel: porqué las construimos y para qué sirven 
 
-### Manuales
+### **Manuales**
 Guías paso a paso para el uso de Tesseract UI y el CMS 
 
-### Documentación 
+### **Documentación** 
 Documentación detallada sobre el proceso de integración, distribución y visualización de datos
