@@ -1,18 +1,6 @@
-# CMS 
+##  CMS 
 
-## Introducción	
-
-## Estructura 
-
-## Elementos	
-* ### Generadores
-* ### Materializadores
-* ### Selectores
-* ### Formateadores
-
-## Secciones	
-* ### Metadata	
-* ### Subtítulo	
-* ### Estadísticas	
-* ### Párrafos	
-* ### Visualizaciones 
+1. Introducción	
+2. Estructura 
+3. Elementos	
+4. Secciones	
