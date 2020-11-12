@@ -4,6 +4,8 @@ Este wiki es la principal fuente de documentación para los desarrolladores que 
 
 ##  Navegación rápida 
 
-### Manual Tesseract
+### Acerca de las plataformas de Datawheel 
 
-### Manual CMS
+### Manuales
+
+### Documentación 
