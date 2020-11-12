@@ -2,16 +2,17 @@
 
 ## Introducción	
 
-## Estructura del CMS
-### Elementos de CMS	
-### Generadores
-### Materializadores
-### Selectores
-### Formateadores
+## Estructura 
+
+## Elementos	
+* ### Generadores
+* ### Materializadores
+* ### Selectores
+* ### Formateadores
 
 ## Secciones	
-### Metadata	
-### Subtítulo	
-### Estadísticas	
-### Párrafos	
-### Visualizaciones 
+* ### Metadata	
+* ### Subtítulo	
+* ### Estadísticas	
+* ### Párrafos	
+* ### Visualizaciones 
