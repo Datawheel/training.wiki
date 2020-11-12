@@ -4,7 +4,7 @@ Este wiki es la principal fuente de documentación para los desarrolladores que 
 
 ##  Navegación rápida 
 
-### **Acerca de las plataformas**
+### **[Acerca de las plataformas](https://github.com/Datawheel/training-/wiki/Acerca-de-las-plataformas)**
 
 Presentamos las plataformas de Datawheel: porqué las construimos y para qué sirven 
 
