@@ -1,10 +1,3 @@
-Tesseract 
-
-CMS
-
-Casos prácticos 
-
-
 # CMS 
 
 ## Introducción	
