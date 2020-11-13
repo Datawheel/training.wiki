@@ -43,3 +43,4 @@ Para crear un selector dinámico se deben seguir los siguientes pasos:
 * **Selector Name**: Nombre interno que tendrá el selector para que las visualizaciones llamen a la variable que está seleccionada en el selector.
 * **Input Label**: Nombre “secundario” del selector. Es el nombre externo que tendrá el selector para el usuario (“fecha”, “año”, “escala”, etc.)
 * **Options**: Opciones disponibles. Existen 2 formas de cargar las opciones: (a) por medio de la opción “Add options”; (b) por medio de entregar un Objeto al selector en la opción avanzada del CMS con el botón de Dynamic Variable.
+* **Visible**: Condicional de visibilidad para perfiles con multinivel o con jerarquías (i.e. Geografía: País, Región, Ciudad), donde ciertos elementos del selector no son adecuados, por lo que se puede condicionar su aparición de acuerdo a variables de jerarquía (`isNation: true` ó `isState:false`).
