@@ -34,6 +34,12 @@ A diferencia del selector de 2 ó 3 opciones, la estética del CMS muestra a los
 
 Para crear un selector dinámico se deben seguir los siguientes pasos:
 
-Se debe crear una variable [ ] que encapsule las alternativas (options) que se usarán en el selector posterior.
-Cada alternativa debe llevar 2 elementos definidos: option y label. Allowed, como se muestra más adelante, hace alusión a la visibilidad de las opciones del selector, y de no ser definido, se presume como siempre visible (always).
-El return del selector o materializador debe retornar la variable que encapsula las alternativas con { }, para poder entregarlo al selector en su opción avanzada de desarrollo.
+1. Se debe crear una variable [ ] que encapsule las alternativas (options) que se usarán en el selector posterior.
+2. Cada alternativa debe llevar 2 elementos definidos: option y label. Allowed, como se muestra más adelante, hace alusión a la visibilidad de las opciones del selector, y de no ser definido, se presume como siempre visible (always).
+3. El return del selector o materializador debe retornar la variable que encapsula las alternativas con { }, para poder entregarlo al selector en su opción avanzada de desarrollo.
+
+### Notas importantes 
+
+* **Selector Name**: Nombre interno que tendrá el selector para que las visualizaciones llamen a la variable que está seleccionada en el selector.
+* **Input Label**: Nombre “secundario” del selector. Es el nombre externo que tendrá el selector para el usuario (“fecha”, “año”, “escala”, etc.)
+* **Options**: Opciones disponibles. Existen 2 formas de cargar las opciones: (a) por medio de la opción “Add options”; (b) por medio de entregar un Objeto al selector en la opción avanzada del CMS con el botón de Dynamic Variable.
