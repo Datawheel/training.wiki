@@ -2,18 +2,15 @@ Existen cuatro elementos en el CMS: generadores, materializadores, selectores, y
 
 ![elementos_cms](https://user-images.githubusercontent.com/7605814/99093860-0b087c80-25a1-11eb-921d-d18dcf9319ac.gif)
 
-
 ## Generadores
 
 Los generadores permiten crear variables dinámicas para construir elementos dinámicos dentro del perfil (textos, visualizaciones, selectores, etc). Su construcción, comienza con la creación de un nuevo generador en la pestaña Generators disponible en el sidebar derecho dentro de un perfil en el CMS. 
 
-<img width="406" alt="add_gen" src="https://user-images.githubusercontent.com/7605814/99094325-a863b080-25a1-11eb-849f-3163045e4634.png">
-
+<img width="300" alt="add_gen" src="https://user-images.githubusercontent.com/7605814/99094325-a863b080-25a1-11eb-849f-3163045e4634.png">
 
 Un generador cuenta con 4 elementos, 3 obligatorios, y 1 opcional.
 
-<img width="758" alt="gen_ed" src="https://user-images.githubusercontent.com/7605814/99096957-eb735300-25a4-11eb-95a2-574d59664d1e.png">
- 
+<img width="600" alt="gen_ed" src="https://user-images.githubusercontent.com/7605814/99096957-eb735300-25a4-11eb-95a2-574d59664d1e.png"> 
 
 ### Name
 identifica los elementos disponibles.
@@ -32,8 +29,6 @@ Permite el procesamiento de los datos obtenidos desde la api. Se puede construir
 
 ![fetch_data](https://user-images.githubusercontent.com/7605814/99096498-540e0000-25a4-11eb-99d2-8a4a48ba14b6.gif)
 
-
 Para un tratamiento personalizado, es posible habilitar un editor de texto de JavaScript mediante el switch UI mode. 
 
-![iu_mode](https://user-images.githubusercontent.com/7605814/99096698-99323200-25a4-11eb-8bde-fa7438597350.gif)
-
+![iu_mode](https://user-images.githubusercontent.com/7605814/99097686-f5e21c80-25a5-11eb-8414-82099abc2dbd.gif)
