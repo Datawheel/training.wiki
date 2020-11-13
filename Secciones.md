@@ -51,3 +51,35 @@ Una vez activado el(los) selector(es), es necesario llamar a la variable asociad
 En este caso, el selector interactúa con la visualización de manera que elige entre las medidas de `Población ocupada` y `Salario`. Al comparar estas alternativas en `yMeasure`, se cambia la variable que se está graficando en el eje Y.
 
 Importante: Una buena práctica es usar un `console.log()` de la variable que guarda el contenido del selector, esto para verificar que se le está pasando desde la llamada del mismo.
+
+***
+
+### Stats
+
+Esta opción permite agregar estadísticas a la sección. Se trata básicamente de un número que se quiere enfatizar con una etiqueta y un subtítulo. Basta con presionar add stat + para abrir la pestaña que permite configurar la sección de estadísticas.
+
+<img width="972" alt="stats" src="https://user-images.githubusercontent.com/7605814/99129593-0319fe00-25dc-11eb-82a5-bbb839e28ff3.png">
+
+Los 4 elementos principales de la sección de estadísticas son:    
+
+**Stat label**: Es una descripción del número que compone a la estadística. Es importante considerar que varias estadísticas con la misma descripción se agruparán en columnas y su etiqueta solo se mostrará una vez.    
+
+**Stat value**: Es el valor sobre el cual se quiere hacer énfasis. Este valor debe ser calculado con anterioridad en un generador o materializador y se accede a él mediante doble llave `{{valor}}`. Adicionalmente se le puede aplicar formatos, por ejemplo agregar el símbolo de porcentaje (30%), abreviar el número (16,5k), agregar separador de miles (1,990,980), incluir el signo de moneda ($1.5M), entre otros. El formato debe ser definido con anterioridad (ver sección crear un formateador). Es una buena práctica que el valor que se asigne a stat value sea un número y no una palabra para resguardar el diseño del sitio.    
+
+**Stat subtitle**: Es un espacio para añadir cualquier aclaración a la estadística. Generalmente se utiliza para indicar el período, fecha, o denominación correspondiente a la estadística.    
+
+**Visible**: La opción de visibilidad permite ocultar o hacer visible la estadística. Se recomienda que al configurar en la visibilidad la misma variable que se llamó en Stat value, la estadística será visible solo si tiene un valor y se evitará mostrar N/A en caso de que la variable no tenga un valor por falta de datos.    
+
+***
+
+### Paragraphs
+
+Los párrafos son explicaciones de la sección en los que enfatizan algunos valores rápidamente visibles en el gráfico. Es importante que la redacción sea precisa, evitar el uso innecesario de conectores, y no crear estadísticas difíciles de obtener con una simple inspección del gráfico. Para agregar un párrafo tienes que presionar add paragraph +
+
+<img width="650" alt="parrafo" src="https://user-images.githubusercontent.com/7605814/99129781-85a2bd80-25dc-11eb-8777-38b2e5d8e2b7.png">
+
+**Importante**: es necesario revisar que los valores que se presentan en el texto correspondan con la visualización. Además, cuando la visualización tenga varios selectores, el texto debe coincidir con la opción marcada por defecto en los selectores. Es una buena práctica tener 2 párrafos por cada sección para mantener las proporciones con la(s) visualización(es).    
+
+Para incluir un párrafo se escribe el texto en el espacio disponible bajo Paragraph. Para redactar un párrafo se pueden llamar variables creadas con anterioridad en un generador o materializador haciendo uso de doble llave `{{valor}}` y aplicar formatters de la misma manera que se explicó para las Stats. 
+
+![parrafo_dinamico](https://user-images.githubusercontent.com/7605814/99129956-ff3aab80-25dc-11eb-834b-f21bf3cac5af.gif)
