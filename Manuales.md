@@ -2,6 +2,7 @@
 
 | **1. Introducción** | **2. Estructura** | **3. Elementos** | **4. Secciones** |
 
+[2. Estructura](https://https://github.com/Datawheel/training-/wiki/Manuales/Estructura)
 
 **1. Introducción**
 
