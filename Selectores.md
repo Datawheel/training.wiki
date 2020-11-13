@@ -18,6 +18,22 @@ Como se mencionó anteriormente, los selectores son cargados en los perfiles, de
 
 ***
 
-¿Cómo crear un selector simple? (2 ó 3 opciones)
+### ¿Cómo crear un selector simple? (2 ó 3 opciones)
 
-Un selector de 2 ó 3 opciones, dada la estética del CMS, permite tomar un comportamiento de botón en un perfil, dado que son pocas opciones y el objetivo es que el usuario pueda interactuar libremente con los perfiles. Para crear un selector simple, primero se deben crear las variables que se usarán en el selector. Las variables pueden ser números enteros (por ejemplo, ids), fechas (por ejemplo, años), textos, (por ejemplo nombres y escalas). En la figura 9 se puede ver el ejemplo de selector.
+Un selector de 2 ó 3 opciones, dada la estética del CMS, permite tomar un comportamiento de botón en un perfil, dado que son pocas opciones y el objetivo es que el usuario pueda interactuar libremente con los perfiles. Para crear un selector simple, primero se deben crear las variables que se usarán en el selector. Las variables pueden ser números enteros (por ejemplo, ids), fechas (por ejemplo, años), textos, (por ejemplo nombres y escalas). 
+
+![selector_simple](https://user-images.githubusercontent.com/7605814/99107622-229d3080-25b4-11eb-8ce1-07639b90706a.gif)
+
+***
+
+### ¿Cómo crear un selector dinámico?
+
+A diferencia del selector de 2 ó 3 opciones, la estética del CMS muestra a los selectores con más de 3 opciones como un comportamiento dropdown de las opciones disponibles, las cuales se ocultan hasta que el usuario haga clic con el selector. Las variables que componen este tipo de selector son las mismas que las de 2 ó 3 opciones, pero dado su largo, pueden ser construidas de manera dinámica de ser necesario.
+
+<img width="968" alt="selector_dinamic" src="https://user-images.githubusercontent.com/7605814/99107970-a35c2c80-25b4-11eb-87ae-c808bed777fb.png">
+
+Para crear un selector dinámico se deben seguir los siguientes pasos:
+
+Se debe crear una variable [ ] que encapsule las alternativas (options) que se usarán en el selector posterior.
+Cada alternativa debe llevar 2 elementos definidos: option y label. Allowed, como se muestra más adelante, hace alusión a la visibilidad de las opciones del selector, y de no ser definido, se presume como siempre visible (always).
+El return del selector o materializador debe retornar la variable que encapsula las alternativas con { }, para poder entregarlo al selector en su opción avanzada de desarrollo.
