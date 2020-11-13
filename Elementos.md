@@ -12,7 +12,7 @@ Los generadores permiten crear variables dinámicas para construir elementos din
 
 Un generador cuenta con 4 elementos, 3 obligatorios, y 1 opcional.
 
-<img width="983" alt="gen_editor" src="https://user-images.githubusercontent.com/7605814/99094507-e9f45b80-25a1-11eb-8d30-5e6aad89ba1c.png">
+<img width="758" alt="gen_ed" src="https://user-images.githubusercontent.com/7605814/99096957-eb735300-25a4-11eb-95a2-574d59664d1e.png">
  
 
 ### Name
