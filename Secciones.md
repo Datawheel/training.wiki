@@ -42,8 +42,12 @@ _Subtitle_ permite agregar un subtítulo a la sección. Para ello, solo es neces
 
 Esta opción permite agregar selectores a la visualización que han sido creados con anterioridad en un selector o materializador (ver la sección sobre crear un selector). En el lado izquierdo (Inactive selectors) aparecerá el listado de selectores disponibles, basta con hacer clic en + para que el selector sea agregado. En el lado derecho (Active selectors) se mostrará el listado de selectores activos. Generalmente una visualización tiene de 1 a 3 selectores, dependiendo de la complejidad de esta misma.
 
-<img width="500" alt="selector activation" src="https://user-images.githubusercontent.com/7605814/99129001-568b4c80-25da-11eb-929a-4fb84e724016.png">
+<img width="550" alt="selector activation" src="https://user-images.githubusercontent.com/7605814/99129001-568b4c80-25da-11eb-929a-4fb84e724016.png">
 
 Una vez activado el(los) selector(es), es necesario llamar a la variable asociada al selector
 
-<img width="500" alt="visualizator_editor" src="https://user-images.githubusercontent.com/7605814/99129095-9e11d880-25da-11eb-89f5-bde6bc06b93d.png">
+<img width="650" alt="selector_var" src="https://user-images.githubusercontent.com/7605814/99129223-f3e68080-25da-11eb-9191-1184f919f530.png">
+
+En este caso, el selector interactúa con la visualización de manera que elige entre las medidas de `Población ocupada` y `Salario`. Al comparar estas alternativas en `yMeasure`, se cambia la variable que se está graficando en el eje Y.
+
+Importante: Una buena práctica es usar un `console.log()` de la variable que guarda el contenido del selector, esto para verificar que se le está pasando desde la llamada del mismo.
