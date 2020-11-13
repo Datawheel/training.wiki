@@ -1,3 +1,3 @@
 La estructura 
 
-![IMG_9710](https://user-images.githubusercontent.com/7605814/99087841-3c7d4a00-2599-11eb-9f03-b492a270949d.jpeg)
+<img width="1440" alt="EstructuraCMS" src="https://user-images.githubusercontent.com/7605814/99088323-e8bf3080-2599-11eb-98a5-5c55dc5fb949.png">
