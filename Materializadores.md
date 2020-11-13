@@ -13,3 +13,9 @@ Además, por como el CMS carga los perfiles, es posible llamar a elementos cread
 Además, por la forma en la que el CMS carga los perfiles, es posible llamar a elementos creados en un generador a un materializador. Esto permite crear contenido “dinámico” respecto a los datos relacionados con la query realizada. En este ejemplo, se realiza una llamada a las variables {name1, name2, id1, id2} con el fin de crear nuevas variables relacionadas llamadas {linkedName}, las cuales quedan a disposición del usuario en el perfil.
 
 <img width="500" alt="materializer_editor" src="https://user-images.githubusercontent.com/7605814/99105864-4743d900-25b1-11eb-920c-3898617d3cea.png">
+
+***
+
+### Notas importantes
+Una **buena práctica** a la hora de crear un materializador con base en un generador, es que el nombre del materializador guarde una relación cercana al generador con los datos que están siendo utilizados, a modo de facilitar la validación del contenido al interior del CMS.
+**NO** puedes llamar a las variables creadas o a los resultados (return) de un materializador en otro materializador, porque crea problemas en la construcción de perfiles a la hora de cargar las páginas.
