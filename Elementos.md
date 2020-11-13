@@ -1,9 +1,9 @@
-Existen cuatro elementos en CMS: (1) generadores; (2) materializadores; (3) selectores, y; (4) formateadores. 
+Existen cuatro elementos en CMS: generadores, materializadores, selectores, y formateadores. 
 
 ![elementos_cms](https://user-images.githubusercontent.com/7605814/99093860-0b087c80-25a1-11eb-921d-d18dcf9319ac.gif)
 
 
-1. Generadores
+## Generadores
 Los generadores permiten crear variables dinámicas para construir elementos dinámicos dentro del perfil (textos, visualizaciones, selectores, etc). Su construcción, comienza con la creación de un nuevo generador en la pestaña Generators disponible en el sidebar derecho dentro de un perfil en el CMS. 
 
 Un generador cuenta con 4 elementos, 2 obligatorios, y 2 opcionales: 
