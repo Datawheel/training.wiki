@@ -28,4 +28,12 @@ dirección (link) o query proveniente de una api disponible (i.e. Tesseract UI);
 
 ### Generated variables 
 
-Permite el procesamiento de los datos obtenidos desde la api. Se puede construir de forma automática o personalizada. Para una asignación automática, es posible llamar a los datos mediante el botón Fetch data. Para un tratamiento personalizado, es posible habilitar un editor de texto de JavaScript mediante el switch UI mode. 
+Permite el procesamiento de los datos obtenidos desde la api. Se puede construir de forma automática o personalizada. Para una asignación automática, es posible llamar a los datos mediante el botón Fetch data. 
+
+![fetch_data](https://user-images.githubusercontent.com/7605814/99096498-540e0000-25a4-11eb-99d2-8a4a48ba14b6.gif)
+
+
+Para un tratamiento personalizado, es posible habilitar un editor de texto de JavaScript mediante el switch UI mode. 
+
+![iu_mode](https://user-images.githubusercontent.com/7605814/99096698-99323200-25a4-11eb-8bde-fa7438597350.gif)
+
