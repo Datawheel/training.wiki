@@ -1,0 +1,1 @@
+Los materializadores, a diferencia de los generadores, son elementos estáticos dentro del CMS, los cuales no constan/necesitan de una query o llamado de datos. Esto les permite cargar elementos que son válidos para cualquier nivel de jerarquía en un perfil.
