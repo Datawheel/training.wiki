@@ -2,8 +2,16 @@ Una de las herramientas más útiles para crear contenido son los selectores. De
 
 Los selectores permiten compactar múltiples visualizaciones en una sección que entrega más información, y permite al usuario jugar con las opciones disponibles, en lugar de descender por el perfil viendo construcciones similares de la misma data en distinto formato. 
 
-<img width="989" alt="selector_cms" src="https://user-images.githubusercontent.com/7605814/99106985-24b2bf80-25b3-11eb-875e-c41a470c5a3c.png">
+<img width="500" alt="selector" src="https://user-images.githubusercontent.com/7605814/99107207-7b1ffe00-25b3-11eb-8045-a638960f1ccd.png">
+
+***
 
 Dependiendo del soporte multilenguaje, o de lo que se trate de lograr en una visualización, las opciones de los selectores tienen dos partes:
-**Label**: Nombre de la opción. Es el valor interno que tendrá la opción al interior del selector en el CMS que no verá el usuario, que se utiliza en la visualización para realizar los cambios que se desean en la misma.
+
+**Label**: Nombre de la opción. Es el valor interno que tendrá la opción al interior del selector en el CMS que no verá el usuario, que se utiliza en la visualización para realizar los cambios que se desean en la misma.    
+
 **Option**:  Nombre de la opción. Es el valor externo que tendrá el selector para el usuario, asociado al atributo que está mostrando el selector. De esta forma, el usuario entiende por el nombre de la opción lo que obtendrá de la visualización, sin ver el trabajo interno y una variable con un nombre inentendible.
+
+Dependiendo del soporte multilenguaje, puede ser necesario considerar más de un “option” a la hora de asignar valores para una alternativa en un selector.
+
+Como se mencionó anteriormente, los selectores son cargados en los perfiles, después de los generadores y materializadores. Esto, debido a que dependen de los primeros para ser construidos acordes al perfil en el que se encuentran. Los selectores pueden ser agrupados en 2 grupos, botones de 2 o 3 opciones, o selectores de más de 3 opciones.
