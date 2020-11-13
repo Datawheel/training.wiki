@@ -15,3 +15,9 @@ Dependiendo del soporte multilenguaje, o de lo que se trate de lograr en una vis
 Dependiendo del soporte multilenguaje, puede ser necesario considerar más de un “option” a la hora de asignar valores para una alternativa en un selector.
 
 Como se mencionó anteriormente, los selectores son cargados en los perfiles, después de los generadores y materializadores. Esto, debido a que dependen de los primeros para ser construidos acordes al perfil en el que se encuentran. Los selectores pueden ser agrupados en 2 grupos, botones de 2 o 3 opciones, o selectores de más de 3 opciones.
+
+***
+
+¿Cómo crear un selector simple? (2 ó 3 opciones)
+
+Un selector de 2 ó 3 opciones, dada la estética del CMS, permite tomar un comportamiento de botón en un perfil, dado que son pocas opciones y el objetivo es que el usuario pueda interactuar libremente con los perfiles. Para crear un selector simple, primero se deben crear las variables que se usarán en el selector. Las variables pueden ser números enteros (por ejemplo, ids), fechas (por ejemplo, años), textos, (por ejemplo nombres y escalas). En la figura 9 se puede ver el ejemplo de selector.
