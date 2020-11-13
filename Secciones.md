@@ -83,3 +83,25 @@ Los párrafos son explicaciones de la sección en los que enfatizan algunos valo
 Para incluir un párrafo se escribe el texto en el espacio disponible bajo Paragraph. Para redactar un párrafo se pueden llamar variables creadas con anterioridad en un generador o materializador haciendo uso de doble llave `{{valor}}` y aplicar formatters de la misma manera que se explicó para las Stats. 
 
 ![parrafo_dinamico](https://user-images.githubusercontent.com/7605814/99129956-ff3aab80-25dc-11eb-834b-f21bf3cac5af.gif)
+
+La sección de párrafo cuenta con la opción Rich Formatting en la esquina superior derecha. Al activarlo se puede dar formato al texto: aplicar negritas, cursivas, agregar links, listas, entre otros.
+
+![parrafo_dinamico_rich](https://user-images.githubusercontent.com/7605814/99130076-59d40780-25dd-11eb-8cab-5a27de165233.gif)
+
+En caso de querer incorporar código html al párrafo, el texto junto al código html debe ser escrito en un materializador y posteriormente llamarlo como variable en Paragraphs.
+
+***
+
+### Visualization  
+
+En esta sección se escribe el código para crear visualizaciones (gráficas, tablas, imágenes) a partir de un conjunto de datos. Para comenzar a crear una visualización basta con presionar Add visualization + para abrir la pestaña que permite hacer las configuraciones para crear la visualización.
+
+<img width="981" alt="visualizador" src="https://user-images.githubusercontent.com/7605814/99130352-17f79100-25de-11eb-9acb-1c0e79d04303.png">
+
+CMS permite crear algunas gráficas sencillas en pocos pasos en la pestaña de configuración. Lo primero es definir el conjunto de datos en Data Endpoint. Al estar trabajando con datos de Tesseract UI, un ejemplo de data endpoint es:
+
+`api.datamexico.org/tesseract/data?<hierarchy>=<id>Quarter=20201&cube=inegi_enoe&drilldowns=Sex,Age+Range&measures=Workforce&parents=false&sparse=false`
+
+Luego, en Visualization se escoge de las opciones disponibles la gráfica que se quiere implementar y se agrega el título en Title. Finalmente se configura la opción de visibilidad como se mencionó en secciones anteriores.  
+
+Las opciones incluidas son limitadas y no suficientemente flexibles para mostrar la información de la mejor manera. Para crear visualizaciones dinámicas, con diversos conjuntos de datos, interactivas con los selectores, y configuraciones personalizadas, es necesario habilitar la opción UI mode y escribir código Javascript. Las visualizaciones del CMS utilizan [d3plus](https://d3plus.org).
