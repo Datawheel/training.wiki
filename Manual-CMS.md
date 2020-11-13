@@ -8,6 +8,6 @@ El Content Management System (CMS) es una tecnología creada en Datawheel para f
 
 El CMS se organiza en perfiles independientes que se crean a partir de [[dimensiones|¿Qué es una dimensión?]]. El CMS está estructurado en tres secciones: 
 1. Dimensiones de datos; 
-2. Herramientas para la creación de contenido: [[generadores|Generadores]], [[materializador|Materializador]], [[selectores|Selector]], y [[formateadores|Formateador]], y; 
+2. Herramientas para la creación de contenido: [[generadores|Generadores]], [[materializador|Materializadores]], [[selectores|Selectores]], y [[formateadores|Formateadores]], y; 
 3. Elementos para dar estructura al sitio: metadata, subtítulos, título, párrafo, y visualizaciones. 
 
