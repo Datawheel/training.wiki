@@ -8,19 +8,18 @@ El generador cuenta con 4 elementos: Name, Description, API, y Generated variabl
 
 <img width="400" alt="gen_ed" src="https://user-images.githubusercontent.com/7605814/99096957-eb735300-25a4-11eb-95a2-574d59664d1e.png">
 
-**Name**
+**Name**   
 identifica los elementos disponibles.   
 
-**Descripción** (opcional).
+**Descripción** (opcional)   
 determina el uso del generador.    
 
-**API** 
+**API**    
 dirección (link) o query proveniente de una api disponible (i.e. Tesseract UI); debe corresponder a un Object Array. 
 
 <img width="200" alt="api_str" src="https://user-images.githubusercontent.com/7605814/99095342-05139b00-25a3-11eb-92d9-8a7aff933fa5.png">
 
-**Generated variables**
-
+**Generated variables**  
 Permite el procesamiento de los datos obtenidos desde la api. Se puede construir de forma automática o personalizada. Para una asignación automática, es posible llamar a los datos mediante el botón Fetch data. 
 
 ![fetch_data](https://user-images.githubusercontent.com/7605814/99096498-540e0000-25a4-11eb-99d2-8a4a48ba14b6.gif)
