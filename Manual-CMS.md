@@ -1,4 +1,4 @@
-**1. Introducción** | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones)
+**1. Introducción** | [2. Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [3. Elementos](https://https://github.com/Datawheel/training-/wiki/Elementos) | [4. Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones)
 
 ## CMS 	
 
