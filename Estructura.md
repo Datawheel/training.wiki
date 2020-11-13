@@ -1,3 +1,9 @@
-La estructura 
+El CMS está organizado en perfiles independientes. Esto permite la generación de contenido que a lo largo del perfil se mantiene por medio de dimensiones compartidas por los datos y que son definidas por la naturaleza del proyecto. La dimensión de datos es un conjunto de atributos que pertenecen a algo de interés. Las dimensiones son cosas como "países", "productos", "universidades", “industrias”, y "años". Para los usuarios del CMS, las dimensiones de datos son puntos de entrada a hechos numéricos (por ejemplo, exportaciones, producción, inversión extranjera, escolaridad, delitos, temperatura) que los usuarios del análisis desean explorar. Una dimensión en el CMS provee la estructura que categoriza los datos para permitir que los usuarios, a través de los perfiles, respondan a sus preguntas.
+
+![first-visualization](https://user-images.githubusercontent.com/7605814/99089905-e4941280-259b-11eb-9939-d38ed8efd60a.gif)
+
+Cada perfil cuenta con generadores, materializadores, selectores y secciones independientes, por lo que la generación de contenido en cada uno de ellos no afecta el contenido del resto de los perfiles. Una excepción a esta regla corresponde a los formateadores (formatters), los cuales son módulos del CMS que permiten evitar tareas repetitivas. Por ejemplo, formato de dólar a valores numéricos (600 → US 600). Los formateadores pueden ser ocupados en distintas partes del CMS. Esto es, pueden aplicarse en los generadores, materializadores, contenido (texto, stats), y las visualizaciones.
 
 <img width="1440" alt="estructura_cms" src="https://user-images.githubusercontent.com/7605814/99089136-e90bfb80-259a-11eb-854d-91927ecfa8ff.png">
+
+Es importante comprender que el ciclo de carga del CMS a la hora de inicializar cada perfil, comienza con los generadores y luego los materializadores. De estos, se pueden cargar y construir los selectores. Se necesita comprender este ciclo para la documentación presentada a continuación.
