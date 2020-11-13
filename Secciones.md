@@ -27,3 +27,23 @@ Existen diferentes opciones de layout, las más utilizadas son:
 * _Layout multi column_: Este diseño permite equilibrar el contenido en columnas. Generalmente se utiliza en la sección de About o Acerca de, tomando los párrafos y dividiéndolos en columnas. 
 
 <img width="500" alt="multiculumn" src="https://user-images.githubusercontent.com/7605814/99122330-20df6700-25cc-11eb-991d-853ec24ca9cd.png">
+
+***
+
+### Subtitle
+
+_Subtitle_ permite agregar un subtítulo a la sección. Para ello, solo es necesario hacer click en Add first subtitle + y escribir el subtítulo. Además, tiene la opción Visible que puede ser configurada de acuerdo con determinadas condiciones de visibilidad. Generalmente no se utilizan subtítulos en las secciones, salvo determinados casos en que se justifica agregarlo. 
+
+<img width="500" alt="subtitle " src="https://user-images.githubusercontent.com/7605814/99128839-eed50180-25d9-11eb-8b20-cbec1982503c.png">
+
+***
+
+### Selector activation
+
+Esta opción permite agregar selectores a la visualización que han sido creados con anterioridad en un selector o materializador (ver la sección sobre crear un selector). En el lado izquierdo (Inactive selectors) aparecerá el listado de selectores disponibles, basta con hacer clic en + para que el selector sea agregado. En el lado derecho (Active selectors) se mostrará el listado de selectores activos. Generalmente una visualización tiene de 1 a 3 selectores, dependiendo de la complejidad de esta misma.
+
+<img width="500" alt="selector activation" src="https://user-images.githubusercontent.com/7605814/99129001-568b4c80-25da-11eb-929a-4fb84e724016.png">
+
+Una vez activado el(los) selector(es), es necesario llamar a la variable asociada al selector
+
+<img width="500" alt="visualizator_editor" src="https://user-images.githubusercontent.com/7605814/99129095-9e11d880-25da-11eb-89f5-bde6bc06b93d.png">
