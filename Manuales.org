@@ -1,9 +1,0 @@
-** CMS 	
-
-| *1. Introducción* | *2. Estructura* | *3. Elementos* | *4. Secciones* |
-
-*1. Introducción*
-
-El Content Management System (CMS) es una tecnología creada en Datawheel para facilitar la distribución y visualización de datos. Al utilizar elementos visuales como tablas, gráficos y mapas, el CMS permite crear perfiles que facilitan transmitir información. Si bien el CMS busca ser intuitivo al usuario, permite utilizar Javascript para crear formas avanzadas de contenido. 
-
-El CMS se organiza en perfiles independientes que se crean a partir de dimensiones. El CMS está estructurado en tres secciones: (1) dimensiones de datos; (2) herramientas para la creación de contenido como generadores, materializadores, selectores, y formateadores, y; (3) elementos para dar estructura al sitio: metadata, subtítulos, título, párrafo, y visualizaciones. 
