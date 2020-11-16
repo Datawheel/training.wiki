@@ -1,5 +1,3 @@
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | Estructura | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) |
-
 El CMS está organizado en perfiles independientes. Esto permite la generación de contenido que a lo largo del perfil se mantiene por medio de dimensiones compartidas por los datos y que son definidas por la naturaleza del proyecto. 
 
 ![perfiles_cms](https://user-images.githubusercontent.com/7605814/99090706-f5915380-259c-11eb-8bd8-289d2f05a3b3.gif)
@@ -13,3 +11,5 @@ Cada perfil cuenta con generadores, materializadores, selectores y secciones ind
 <img width="650" alt="est_cms" src="https://user-images.githubusercontent.com/7605814/99092499-35593a80-259f-11eb-8400-b9f78aa4d342.png">
 
 Es importante comprender que el ciclo de carga del CMS a la hora de inicializar cada perfil, comienza con los generadores y luego los materializadores. De estos, se pueden cargar y construir los selectores. Se necesita comprender este ciclo para la documentación presentada a continuación.
+
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | Estructura | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) |
