@@ -20,4 +20,4 @@ Descripción del formateador. Utilizado para comentar brevemente qué operación
 * Dado que los formateadores son funciones, retornan valores asociados para lo que fueron construidos. Por ello, usarlos en variables inapropiadas puede tener como consecuencia generar N/A en textos donde se esperaban valores, o propiciar textos mal escritos por la sintaxis misma de lo escrito.   
 * Un formateador puede ser llamado directamente al elemento deseado por medio de: `variables.nombreFormatter(n)`, siendo n el elemento que se quiere transformar.
 
-| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) |
