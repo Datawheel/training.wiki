@@ -1,5 +1,3 @@
-| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
-
 Una de las herramientas más útiles para crear contenido son los selectores. Dependiendo de sus opciones, pueden ser botones simples de 2 ó 3 opciones, o pueden ser selectores de múltiples opciones. 
 
 Los selectores permiten compactar múltiples visualizaciones en una sección que entrega más información, y permite al usuario jugar con las opciones disponibles, en lugar de descender por el perfil viendo construcciones similares de la misma data en distinto formato. 
@@ -46,3 +44,6 @@ Para crear un selector dinámico se deben seguir los siguientes pasos:
 * **Input Label**: Nombre “secundario” del selector. Es el nombre externo que tendrá el selector para el usuario (“fecha”, “año”, “escala”, etc.)
 * **Options**: Opciones disponibles. Existen 2 formas de cargar las opciones: (a) por medio de la opción “Add options”; (b) por medio de entregar un Objeto al selector en la opción avanzada del CMS con el botón de Dynamic Variable.
 * **Visible**: Condicional de visibilidad para perfiles con multinivel o con jerarquías (i.e. Geografía: País, Región, Ciudad), donde ciertos elementos del selector no son adecuados, por lo que se puede condicionar su aparición de acuerdo a variables de jerarquía (`isNation: true` ó `isState:false`).
+
+| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
+
