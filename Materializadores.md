@@ -1,5 +1,3 @@
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Estructura) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos] | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
-
 Los materializadores, a diferencia de los generadores, son elementos estáticos dentro del CMS, los cuales no constan/necesitan de una query o llamado de datos. Esto les permite cargar elementos que son válidos para cualquier nivel de jerarquía en un perfil. 
 Esta herramienta comparte 2 elementos en común con un generador:
 1. **Name**   
@@ -21,3 +19,5 @@ Además, por la forma en la que el CMS carga los perfiles, es posible llamar a e
 ### Notas importantes
 Una **buena práctica** a la hora de crear un materializador con base en un generador, es que el nombre del materializador guarde una relación cercana al generador con los datos que están siendo utilizados, a modo de facilitar la validación del contenido al interior del CMS.
 **NO** puedes llamar a las variables creadas o a los resultados (return) de un materializador en otro materializador, porque crea problemas en la construcción de perfiles a la hora de cargar las páginas.
+
+| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
