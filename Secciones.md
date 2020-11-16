@@ -106,5 +106,5 @@ Luego, en Visualization se escoge de las opciones disponibles la gráfica que se
 
 Las opciones incluidas son limitadas y no suficientemente flexibles para mostrar la información de la mejor manera. Para crear visualizaciones dinámicas, con diversos conjuntos de datos, interactivas con los selectores, y configuraciones personalizadas, es necesario habilitar la opción UI mode y escribir código Javascript. Las visualizaciones del CMS utilizan [d3plus](https://d3plus.org).
 
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | Secciones |
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | Secciones | [Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F) |
 
