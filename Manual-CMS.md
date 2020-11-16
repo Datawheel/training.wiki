@@ -7,4 +7,4 @@ El CMS se organiza en perfiles independientes que se crean a partir de [[dimensi
 2. Herramientas para la creación de contenido: [[generadores|Generadores]], [[materializador|Materializadores]], [[selectores|Selectores]], y [[formateadores|Formateadores]], y; 
 3. Elementos para dar [estructura ](https://github.com/Datawheel/training-/wiki/Secciones) al sitio: metadata, subtítulos, título, párrafo, y visualizaciones. 
 
-![imageLikeEmbed](https://user-images.githubusercontent.com/7605814/99310956-ce02eb00-2829-11eb-80f4-29002a98c75b.png)
+<img width="815" alt="Screen Shot 2020-11-16 at 4 56 42 PM" src="https://user-images.githubusercontent.com/7605814/99312909-b9742200-282c-11eb-9f4a-e3815326c1a1.png">
