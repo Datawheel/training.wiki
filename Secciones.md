@@ -1,3 +1,5 @@
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | Secciones |
+
 Las secciones permiten trabajar el contenido que es visible en los sitios. En cada sección se puede agregar título (Metadata) y subtítulo, estadísticas, párrafos y visualizaciones. Además, se puede elegir entre diferentes configuraciones en el sitio para mostrar la información. 
 
 <img width="550" alt="Secciones" src="https://user-images.githubusercontent.com/7605814/99121035-e5439d80-25c9-11eb-9c97-7c9d9ed9a34c.png">
