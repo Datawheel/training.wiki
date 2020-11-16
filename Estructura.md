@@ -12,4 +12,4 @@ Cada perfil cuenta con generadores, materializadores, selectores y secciones ind
 
 Es importante comprender que el ciclo de carga del CMS a la hora de inicializar cada perfil, comienza con los generadores y luego los materializadores. De estos, se pueden cargar y construir los selectores. Se necesita comprender este ciclo para la documentación presentada a continuación.
 
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | Estructura | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) |
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | Estructura | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) | Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F) |
