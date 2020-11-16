@@ -1,3 +1,5 @@
+[generadores](https://github.com/Datawheel/training-/wiki/Generadores), [selectores](https://github.com/Datawheel/training-/wiki/Selectores), y [materializadores](https://github.com/Datawheel/training-/wiki/Materializadores)
+
 A diferencia de los elementos anteriormente mencionados, los formateadores son fórmulas/funciones que pueden ser llamadas para que realicen cambios a una variable de una forma deseada.
 
 Los elementos que componen un formateador se puede ver en la figura 12 y se describen a continuación:
