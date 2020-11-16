@@ -1,4 +1,5 @@
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/¿Qué es el CMS?) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos] | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
+| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
+
 
 
 Los generadores permiten crear variables dinámicas para construir elementos dinámicos dentro del perfil (textos, visualizaciones, selectores, etc). Su construcción, comienza con la creación de un nuevo generador en la pestaña Generators disponible en el sidebar derecho dentro de un perfil en el CMS. 
