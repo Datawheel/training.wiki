@@ -1,4 +1,4 @@
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos] | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | Elementos | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
 
 Existen cuatro elementos en el CMS: [generadores ](https://github.com/Datawheel/training-/wiki/Generadores),[materializadores ](https://github.com/Datawheel/training-/wiki/Materializadores), [selectores ](https://github.com/Datawheel/training-/wiki/Selectores), y [formateadores ](https://github.com/Datawheel/training-/wiki/formateadores). 
 
