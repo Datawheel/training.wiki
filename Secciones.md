@@ -1,5 +1,3 @@
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | Secciones |
-
 Las secciones permiten trabajar el contenido que es visible en los sitios. En cada sección se puede agregar título (Metadata) y subtítulo, estadísticas, párrafos y visualizaciones. Además, se puede elegir entre diferentes configuraciones en el sitio para mostrar la información. 
 
 <img width="550" alt="Secciones" src="https://user-images.githubusercontent.com/7605814/99121035-e5439d80-25c9-11eb-9c97-7c9d9ed9a34c.png">
@@ -107,3 +105,6 @@ CMS permite crear algunas gráficas sencillas en pocos pasos en la pestaña de c
 Luego, en Visualization se escoge de las opciones disponibles la gráfica que se quiere implementar y se agrega el título en Title. Finalmente se configura la opción de visibilidad como se mencionó en secciones anteriores.  
 
 Las opciones incluidas son limitadas y no suficientemente flexibles para mostrar la información de la mejor manera. Para crear visualizaciones dinámicas, con diversos conjuntos de datos, interactivas con los selectores, y configuraciones personalizadas, es necesario habilitar la opción UI mode y escribir código Javascript. Las visualizaciones del CMS utilizan [d3plus](https://d3plus.org).
+
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | Secciones |
+
