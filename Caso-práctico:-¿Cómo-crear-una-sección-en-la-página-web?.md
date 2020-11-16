@@ -68,5 +68,44 @@ Al tener la información correspondiente, se hace el código en la consola utili
 
 ![pasted image 9](https://user-images.githubusercontent.com/7605814/99286471-ed3c5100-2806-11eb-82bf-52d75a2898f2.png)
 
+Como se puede ver en la figura X la variable retornada es “testGDP”, esta variable es la que entrega el último valor del PIB anual(el más actualizado).  Para asegurar que la variable es retornada, se sugiere revisar el generador y ver si se retorna el valor, ejemplificado aquí. Una vez creado el generador, se procede a ocuparlo en la sección Stats, donde se tendrá que “llamar” a la variable “testGdp” .
 
+![pasted image 12](https://user-images.githubusercontent.com/7605814/99286678-2f659280-2807-11eb-9b44-31a14d5ddf4e.png)
 
+Finalmente, el último paso para crear la Estadística, es presionar el botón de agregar Stats y completar la descripción, en donde se llamará a la variable creada como `{{testGDP}}`  y se le aplica el fomatter _pesoMX_, el cual le da formato de pesos a la variable.
+
+![pasted image 321](https://user-images.githubusercontent.com/7605814/99286838-75225b00-2807-11eb-9322-3467d9aafd06.png)
+
+Finalmente la estadística se ve reflejada. 
+
+![pasted image 234](https://user-images.githubusercontent.com/7605814/99286915-8f5c3900-2807-11eb-9774-9ed599b031b0.png)
+
+### Paragraph 
+
+Para crear un párrafo, solo se requiere presionar el boton “add paragraph” y escribir el contenido, en este caso agregaremos una pequeña oración y llamaremos a la variable `testGDP`.
+
+![pasted image 0112](https://user-images.githubusercontent.com/7605814/99287038-be72aa80-2807-11eb-9f6e-8d77824c9332.png)
+
+Finalmente se visualiza el párrafo. 
+
+![pasted image 03334](https://user-images.githubusercontent.com/7605814/99287168-e7933b00-2807-11eb-985a-dc5d74d3d74e.png)
+
+### Vusualización
+
+Para crear una visualización se presiona el botón “add visualization”, y aparecerá el editor de visualizaciones. El primer paso es agregar una API en el “Data endpoint”, para esto buscaremos la API en Tesseract UI, copiaremos la URL desde “Debug parameters”. Como el objetivo es visualizar el producto interno bruto anual por sector industrial, elegiremos el cubo inegi_gdp, drilldown: Year y Cut: sector (explicado anteriormente), donde luego se agregara el customHierarchy como se mostró anteriormente.
+
+**Api**: `https://dev-api.datamexico.org/tesseract/data.jsonrecords?<hierarchy>=<id>&cube=inegi_gdp&drilldowns=Sector%2CYear&measures=GDP&parents=false&sparse=false`
+
+Luego de obtener la API, se elige el tipo de visualización, en este caso será un Lineplot, que se usa para visualizar variaciones en el tiempo, además se elige la opción grouping por sector, para que así la visualización se muestre en cada sector industrial. Por último, se definen las variables X: tiempo  e Y : producto interno bruto.
+
+![pasted image 03243](https://user-images.githubusercontent.com/7605814/99287439-3d67e300-2808-11eb-87e5-d822491a92a2.png)
+
+Una vez rellenado las opciones del editor de la visualización, se genera la visualización.
+
+![pasted image 01232ed](https://user-images.githubusercontent.com/7605814/99287533-5ff9fc00-2808-11eb-840a-d9f809bbca24.png)
+
+Finalmente, la sección completa en la página web, con los elementos creados anteriormente (selector, estadística, párrafo y visualización) se muestran. Donde el producto interno bruto corresponde al Titulo, el selector tiene las opciones de mostrar la información de forma anual y trimestral, ademas se creó la estadística que refleja el PIB del año 2020, también esta el párrafo y por último la visualización que muestra cómo varía el PIB en los años 1993-2020 en el sector Z.
+ 
+![pasted image 0wef3r](https://user-images.githubusercontent.com/7605814/99287646-84ee6f00-2808-11eb-9682-ac43c13a51b7.png)
+
+![pasted image 3ergf3](https://user-images.githubusercontent.com/7605814/99287728-9d5e8980-2808-11eb-8b0a-8fe0bc16a242.png)
