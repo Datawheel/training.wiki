@@ -1,4 +1,4 @@
-generadores(https://github.com/Datawheel/training-/wiki/Generadores), [selectores](https://github.com/Datawheel/training-/wiki/Selectores), y [formateadores](https://github.com/Datawheel/training-/wiki/formateadores)
+[generadores](https://github.com/Datawheel/training-/wiki/Generadores), [selectores](https://github.com/Datawheel/training-/wiki/Selectores), y [formateadores](https://github.com/Datawheel/training-/wiki/formateadores)
 
 **Maerializadores**
 
