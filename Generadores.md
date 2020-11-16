@@ -1,7 +1,3 @@
-| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
-
-
-
 Los generadores permiten crear variables dinámicas para construir elementos dinámicos dentro del perfil (textos, visualizaciones, selectores, etc). Su construcción, comienza con la creación de un nuevo generador en la pestaña Generators disponible en el sidebar derecho dentro de un perfil en el CMS. 
 
 <img width="280" alt="add_gen" src="https://user-images.githubusercontent.com/7605814/99094325-a863b080-25a1-11eb-849f-3163045e4634.png">   
@@ -58,3 +54,6 @@ En caso de ser requeridos en el editor de código, es necesario inicializar dich
 * Si se utiliza el editor de código para la creación de variables en un generador, es importante estar **SEGUROS** de que el tratamiento relacionado dentro del editor de texto posea siempre un retorno válido y no genere conflictos durante el proceso. Un ejemplo recurrente, es retornar el primer elemento de los datos recibidos o data[0], elemento que no existe si el retorno de la llamada de datos es un arreglo vacío.
 * Un generador **NO** debe retornar un elevado número de variables de no ser necesario. Un elevado número de variables retornadas genera problemas de rendimiento dentro del CMS y del sitio en desarrollo. En casos excepcionales, retornos demasiado largos, pueden provocar una pérdida en la obtención del resto de los generadores, lo cual puede afectar el proyecto en desarrollo en su totalidad.
 * De ser posible, es importante analizar los datos obtenidos de cada generador, de modo de evitar realizar múltiples llamadas a un mismo api link.
+
+| [¿Qué es el CMS?](https://https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones) |
+
