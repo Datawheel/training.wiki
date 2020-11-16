@@ -110,4 +110,4 @@ Finalmente, la sección completa en la página web, con los elementos creados an
 
 ![pasted image 3ergf3](https://user-images.githubusercontent.com/7605814/99287728-9d5e8980-2808-11eb-8b0a-8fe0bc16a242.png)
 
-| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones |
+| [¿Qué es el CMS?](https://github.com/Datawheel/training-/wiki/Manual-CMS) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) |
