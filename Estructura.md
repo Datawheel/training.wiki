@@ -1,3 +1,5 @@
+| [1. Introducción](https://https://github.com/Datawheel/training-/wiki/Introduccion) | 2. Estructura | [3. Elementos](https://https://github.com/Datawheel/training-/wiki/Elementos) | [4. Secciones](https://https://github.com/Datawheel/training-/wiki/Secciones)
+
 El CMS está organizado en perfiles independientes. Esto permite la generación de contenido que a lo largo del perfil se mantiene por medio de dimensiones compartidas por los datos y que son definidas por la naturaleza del proyecto. 
 
 ![perfiles_cms](https://user-images.githubusercontent.com/7605814/99090706-f5915380-259c-11eb-8bd8-289d2f05a3b3.gif)
