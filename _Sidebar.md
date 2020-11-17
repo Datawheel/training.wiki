@@ -13,7 +13,8 @@
 * [Generadores](https://github.com/Datawheel/training-/wiki/Generadores)
 * [Materializadores](https://github.com/Datawheel/training-/wiki/Materializadores)
 * [Selectores](https://github.com/Datawheel/training-/wiki/Selectores)
-* [Formateadores](https://github.com/Datawheel/training-/wiki/Formateadores)  
+* [Formateadores](https://github.com/Datawheel/training-/wiki/Formateadores)
+
 [Secciones](https://github.com/Datawheel/training-/wiki/Secciones)
 * Metadata
 * Subtítulo 
