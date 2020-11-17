@@ -2,6 +2,8 @@
 
 [Introducción](https://github.com/Datawheel/training-/wiki/Manual-CMS) 
 
+[Estructura](https://github.com/Datawheel/training-/wiki/Estructura)
+
 [Elementos](https://github.com/Datawheel/training-/wiki/Elementos)
 
 [Generadores](https://github.com/Datawheel/training-/wiki/Generadores)
