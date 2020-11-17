@@ -1,4 +1,4 @@
-**Acerca de las plataformas**
+**[Acerca de las plataformas](https://github.com/Datawheel/training-/wiki/Acerca-de-las-plataformas)**
 
 **Documentación**   
 
