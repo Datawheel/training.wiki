@@ -1,7 +1,3 @@
-[generadores](https://github.com/Datawheel/training-/wiki/Generadores), [selectores](https://github.com/Datawheel/training-/wiki/Selectores), y [formateadores](https://github.com/Datawheel/training-/wiki/formateadores)
-
-**Maerializadores**
-
 Los materializadores, a diferencia de los generadores, son elementos estáticos dentro del CMS, los cuales no constan/necesitan de una query o llamado de datos. Esto les permite cargar elementos que son válidos para cualquier nivel de jerarquía en un perfil. 
 Esta herramienta comparte 2 elementos en común con un generador:
 1. **Name**   
