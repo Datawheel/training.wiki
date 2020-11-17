@@ -6,7 +6,6 @@
 * Manual CMS
 
 **Manual CMS**
-
 [Introducción](https://github.com/Datawheel/training-/wiki/Manual-CMS) 
 [Estructura](https://github.com/Datawheel/training-/wiki/Estructura)
 [Elementos](https://github.com/Datawheel/training-/wiki/Elementos)
