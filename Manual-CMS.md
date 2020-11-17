@@ -1,5 +1,3 @@
-| **¿Qué es el CMS?** | [Elementos](https://github.com/Datawheel/training-/wiki/Elementos) | [Estructura](https://github.com/Datawheel/training-/wiki/Estructura) |  [Secciones](https://github.com/Datawheel/training-/wiki/Secciones) | [Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F) |
-
 El Content Management System (CMS) es una tecnología creada en Datawheel para facilitar la distribución y visualización de datos. Al utilizar elementos visuales como tablas, gráficos y mapas, el CMS permite crear perfiles que facilitan transmitir información. Si bien el CMS busca ser intuitivo al usuario, permite utilizar Javascript para crear formas avanzadas de contenido. 
 
 El CMS se organiza en perfiles independientes que se crean a partir de dimensiones. La interface del CMS está dividida en tres partes: 
