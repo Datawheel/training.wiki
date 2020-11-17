@@ -1,23 +1,23 @@
-# Contenido CMS
+**Contenido CMS**
 
-## [Introducción](https://github.com/Datawheel/training-/wiki/Manual-CMS) 
+[Introducción](https://github.com/Datawheel/training-/wiki/Manual-CMS) 
 
-## [Elementos](https://github.com/Datawheel/training-/wiki/Elementos)
+[Elementos](https://github.com/Datawheel/training-/wiki/Elementos)
 
-### [Generadores](https://github.com/Datawheel/training-/wiki/Generadores)
+[Generadores](https://github.com/Datawheel/training-/wiki/Generadores)
 
-### [Materializadores](https://github.com/Datawheel/training-/wiki/Materializadores)
+[Materializadores](https://github.com/Datawheel/training-/wiki/Materializadores)
 
-### [Selectores](https://github.com/Datawheel/training-/wiki/Selectores)
+[Selectores](https://github.com/Datawheel/training-/wiki/Selectores)
 
-### [Formateadores](https://github.com/Datawheel/training-/wiki/Formateadores)
+[Formateadores](https://github.com/Datawheel/training-/wiki/Formateadores)
 
-## [Secciones](https://github.com/Datawheel/training-/wiki/Secciones)
+[Secciones](https://github.com/Datawheel/training-/wiki/Secciones)
 
-### Metadata
-### Subtítulo 
-### Estadísticas
-### Párrafos 
-### Visualización 
+Metadata
+Subtítulo 
+Estadísticas
+Párrafos 
+Visualización 
 
-## [Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F) 
+[Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F) 
