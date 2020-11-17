@@ -1,4 +1,11 @@
-**Contenido CMS**
+**Acerca de las plataformas**
+
+**Documentación**
+* Manual ETL
+* Manual Tesseract UI
+* Manual CMS
+
+**Manual CMS**
 
 [Introducción](https://github.com/Datawheel/training-/wiki/Manual-CMS) 
 
