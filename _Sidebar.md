@@ -1,6 +1,6 @@
 **[Acerca de las plataformas](https://github.com/Datawheel/training-/wiki/Acerca-de-las-plataformas)**
 
-**Documentación**   
+**[Documentación](https://github.com/Datawheel/training-/wiki/Documentación)**   
 
 **Manual ETL**   
 
