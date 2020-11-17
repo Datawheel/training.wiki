@@ -1,7 +1,3 @@
-[materializadores](https://github.com/Datawheel/training-/wiki/Materializadores), [selectores](https://github.com/Datawheel/training-/wiki/Selectores), y [formateadores](https://github.com/Datawheel/training-/wiki/formateadores)
- 
-**Generadores**
-
 Los generadores permiten crear variables dinámicas para construir elementos dinámicos dentro del perfil (textos, visualizaciones, selectores, etc). Su construcción, comienza con la creación de un nuevo generador en la pestaña Generators disponible en el sidebar derecho dentro de un perfil en el CMS. 
 
 <img width="280" alt="add_gen" src="https://user-images.githubusercontent.com/7605814/99094325-a863b080-25a1-11eb-849f-3163045e4634.png">   
