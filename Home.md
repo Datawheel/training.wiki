@@ -9,4 +9,4 @@ Este wiki es la principal fuente de documentación para el entrenamiento de los 
 Presentamos las plataformas de Datawheel: porqué las construimos y para qué sirven 
 
 ### **[Documentación ](https://github.com/Datawheel/training-/wiki/Documentación)** 
-**Manual ETL**, **Manual Tesseract UI**, y **[Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS)**
+Manual ETL, Manual Tesseract UI, y [Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS).
