@@ -4,11 +4,11 @@ IMAGEN
 
 **Elementos de Tesseract UI**
 1. [[Cubos|Cubos]]
-2. Query
-3. Drilldowns
-4. Medidas
-5. Cortes
-6. Calculadora
-7. Opciones de Tesseract UI
+2. [[Query|Query]]
+3. [[Drilldowns|Drilldowns]]
+4. [[Medidas|Medidas]]
+5. [[Cortes|Cortes]]
+6. [[Calculadora|Calculadora]]
+7. [[Opciones de Tesseract UI|Opciones de Tesseract UI]]
 
 
