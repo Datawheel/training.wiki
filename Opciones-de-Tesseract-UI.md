@@ -20,10 +20,10 @@ Tesseract LogicLayer API URL
 
 Tesseract UI incluye opciones que facilitan el manejo de las queries. Estos se pueden colocar al final de una Tesseract LogicLayer API URL. Por ejemplo, a la hora de buscar cuales son los principales productos exportados por un país, no es conveniente traer toda la data, debido a que el país puede exportar muchos productos, lo que se traduce en una query muy pesada que ralentiza todo el perfil. Algunas de las opciones disponibles son:
 
-*** Limit:**  &limit=<value>, limita la query solo a un número establecido de resultados. Ejemplo: &limit=5
-*** Sort:** &sort = <measure>.<asc/desc>, ordena los resultados en base a una medida establecida. Ejemplo: &sort=Trade+Value.desc
-*** Exclude:** &exclude = <drilldown><value>, excluye resultados que cumplan con esta característica. Ejemplo: &exclude=Unit:nx 
-*** Time:** &time=year.latest entrega datos disponibles respecto del año más reciente de datos.
-*** Debug:** &debug=true, en caso de que la query no funcione, entrega un registro acerca de por qué no funcionó. 
+** Limit:**  &limit=<value>, limita la query solo a un número establecido de resultados. Ejemplo: &limit=5
+** Sort:** &sort = <measure>.<asc/desc>, ordena los resultados en base a una medida establecida. Ejemplo: &sort=Trade+Value.desc
+** Exclude:** &exclude = <drilldown><value>, excluye resultados que cumplan con esta característica. Ejemplo: &exclude=Unit:nx 
+** Time:** &time=year.latest entrega datos disponibles respecto del año más reciente de datos.
+** Debug:** &debug=true, en caso de que la query no funcione, entrega un registro acerca de por qué no funcionó. 
 
 
