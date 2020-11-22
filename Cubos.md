@@ -1,0 +1,3 @@
+El cubo es la fuente principal de datos disponible para trabajar en el CMS, este permite trabajar de forma dinámica, ya que, en él se pueden escoger las variables con las que el usuario desea trabajar (drilldowns), las cuales pueden presentar observaciones con distintas medidas. Además, esta herramienta permite realizar distintos filtros con el objetivo de obtener data más específica. 
+
+En la figura se muestran los diferentes cubos que puedes elegir para ver las distintas clases de datos disponibles. Estas fuentes de información se desprenden mayoritariamente de encuestas y bases de datos de diferentes organizaciones.
