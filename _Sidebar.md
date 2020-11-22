@@ -1,9 +1,7 @@
 **[Documentación](https://github.com/Datawheel/training-/wiki/Documentación)**   
 
 **Manual ETL**   
-
-**Manual Tesseract UI**   
-
+**[Manual Tesseract UI](https://github.com/Datawheel/training-/wiki/Manual-Tesseract-UI)**  
 **[Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS)**  
 [Introducción](https://github.com/Datawheel/training-/wiki/Manual-CMS)   
 [Estructura](https://github.com/Datawheel/training-/wiki/Estructura)  
