@@ -7,4 +7,4 @@
 [Estructura](https://github.com/Datawheel/training-/wiki/Estructura)  
 [Elementos](https://github.com/Datawheel/training-/wiki/Elementos)   
 [Secciones](https://github.com/Datawheel/training-/wiki/Secciones)  
-[Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F) 
+**[Caso práctico](https://github.com/Datawheel/training-/wiki/Caso-práctico:-¿Cómo-crear-una-sección-en-la-página-web%3F)**
