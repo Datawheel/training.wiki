@@ -3,7 +3,7 @@ Tesseract UI es una tecnología creada por Datawheel que permite acceder a las d
 IMAGEN
 
 Elementos de Tesseract UI
-1. Cubos
+1. [[Cubos|Cubos]]
 2. Query
 3. Drilldowns
 4. Medidas
