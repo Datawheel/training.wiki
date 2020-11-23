@@ -77,3 +77,5 @@ Tesseract UI tiene 3 opciones de cálculo, las cuales se presentan a continuaci�
 * Only return non-empty data: Omite los resultados a los que le falten datos.
 * Include parent levels: Añade columnas padres respecto de los drilldowns en caso de que existiesen, por ejemplo, para una query que incluya el parámetro Month. 
 * Optimize sparse results: Cuando se utiliza esta opción se eliminan las filas donde la measure es cero, por ejemplo, en el caso de traer información de forma mensual y en Marzo no existe data, esta fila no se informa. 
+
+<img width="596" alt="Screen Shot 2020-11-23 at 9 19 45 AM" src="https://user-images.githubusercontent.com/7605814/99972884-1318a700-2d6d-11eb-872d-8491e32960dd.png">
