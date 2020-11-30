@@ -76,6 +76,7 @@ Tesseract UI tiene 3 opciones de cálculo, las cuales se presentan a continuaci�
 * Optimize sparse results: Cuando se utiliza esta opción se eliminan las filas donde la measure es cero, por ejemplo, en el caso de traer información de forma mensual y en Marzo no existe data, esta fila no se informa. 
 
 **8. Modos de Tesseract UI**
+
 <img width="596" alt="Screen Shot 2020-11-23 at 9 19 45 AM" src="https://user-images.githubusercontent.com/7605814/99972884-1318a700-2d6d-11eb-872d-8491e32960dd.png">
 
 1. Modo Diurno/Nocturno: Cambia los colores de la interfaz a una paleta de colores claras
