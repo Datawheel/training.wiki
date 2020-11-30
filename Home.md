@@ -8,6 +8,6 @@ Datawheel en el paso del tiempo ha ido desarrollando sus propias tecnologias, en
 Descripción y proceso de construcción de las plataformas 
 
 ### [Documentación ](https://github.com/Datawheel/training-/wiki/Documentación) 
-Manual ETL, Manual Tesseract UI, y [Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS).
+Manual ETL, [Manual Tesseract UI](https://github.com/Datawheel/training/wiki/Manual-Tesseract-UI), y [Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS).
 
 Para mayor información sobre la empresa, te invitamos a conocer el sitio oficial [Datawheel](https://www.datawheel.us).
