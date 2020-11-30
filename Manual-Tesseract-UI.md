@@ -1,7 +1,5 @@
 Tesseract UI es una tecnología creada por Datawheel que permite acceder a las distintas bases de datos existentes en un proyecto. Su interfaz facilita el acceso y el filtrado de información en base a elementos como drilldowns y cortes. 
 
-IMAGEN
-
 **Elementos de Tesseract UI**
 1. [[Cubos|Cubos]]
 2. [[Query|Query]]
@@ -30,11 +28,11 @@ El cubo es la fuente principal de datos disponibles para trabajar en el CMS. Tes
 
 **2. Query**
 
-![quary](https://user-images.githubusercontent.com/7605814/99818929-d2c2ea00-2b1c-11eb-85f3-acb96129b825.gif)
-
 Una query es la manera en la que Tesseract UI entrega la información pedida por el usuario, y permite descargar datos en formato CSV, JSON Tidy y JSON Arrays.  Tesseract UI entrega información acerca de los parámetros utilizados en la query (olap-client y query state). Asimismo, contiene dos URL adicionales que específicamente se utilizan como la conexión entre los datos y el trabajo de visualización y creación de contenido en el CMS: 
 * Tesseract Aggregate API URL
 * Tesseract LogicLayer API URL
+
+![quary](https://user-images.githubusercontent.com/7605814/99818929-d2c2ea00-2b1c-11eb-85f3-acb96129b825.gif)
 
 Tesseract UI incluye opciones que facilitan el manejo de las queries. Estos se pueden colocar al final de una Tesseract LogicLayer API URL. Por ejemplo, a la hora de buscar cuales son los principales productos producidos por una región, es más eficiente llamar a los datos que resultan pertinentes, debido a que una región puede producir muchas variadades, lo que se traduce en una query muy pesada que hace lento al perfil. Algunas de las opciones disponibles son:
 
@@ -67,7 +65,6 @@ Tesseract UI tiene 3 opciones de cálculo, las cuales se presentan a continuaci�
 * Growth: Para realizar cálculos de crecimiento, para utilizar esta herramienta se debe escoger la medida que se quiere analizar y un parámetro de tiempo bajo el cual se quiere comparar, es importante destacar que para realizar este cálculo se debe tener como drilldown la variable tiempo.   
 
 * RCA: No funcional. 
-
 * Top K: No funcional. 
 
 **7. Options**
@@ -78,4 +75,14 @@ Tesseract UI tiene 3 opciones de cálculo, las cuales se presentan a continuaci�
 * Include parent levels: Añade columnas padres respecto de los drilldowns en caso de que existiesen, por ejemplo, para una query que incluya el parámetro Month. 
 * Optimize sparse results: Cuando se utiliza esta opción se eliminan las filas donde la measure es cero, por ejemplo, en el caso de traer información de forma mensual y en Marzo no existe data, esta fila no se informa. 
 
+**8. Modos de Tesseract UI**
 <img width="596" alt="Screen Shot 2020-11-23 at 9 19 45 AM" src="https://user-images.githubusercontent.com/7605814/99972884-1318a700-2d6d-11eb-872d-8491e32960dd.png">
+
+1. Modo Diurno/Nocturno: Cambia los colores de la interfaz a una paleta de colores claras
+u oscuras.
+2. Queries destacadas: Repositorio de Queris guardadas previamente.
+3. Parámetros de debug: Permite descargar datos en formato CSV, JSON Tidy y JSON
+Arrays. Además, entrega información acerca de los parámetros utilizados en la query
+como muestra la imagen en la sección olap-client y query state.
+4. Copiar al portapapeles: Facilita la copia de la URL, pasándola directo al
+portapapeles.
