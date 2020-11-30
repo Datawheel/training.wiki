@@ -8,7 +8,7 @@ Teserract UI es una tecnología creada por Datawheel que permite acceder a las d
 
 **[CMS](https://github.com/Datawheel/training/blob/main/Manual%20CMS.pdf)**
 
-El Content Management System (CMS) es una tecnología creada en Datawheel para facilitar la distribución y visualización de datos. Al utilizar elementos visuales como tablas, gráficos y mapas, el CMS permite crear perfiles con diversos elementos que facilitan transmitir la información. Si bien el CMS busca ser intuitivo al usuario, permite utilizar Javascript para crear formas avanzadas de contenido. En el manual encontraras toda la descripción de esta tecnología, se divide en tres partes, las cuales son dimensiones, herammientas y secciones. 
+El Content Management System (CMS) es una tecnología creada en Datawheel para facilitar la distribución y visualización de datos. Al utilizar elementos visuales como tablas, gráficos y mapas, el CMS permite crear perfiles con diversos elementos que facilitan transmitir la información. Si bien el CMS busca ser intuitivo al usuario, permite utilizar Javascript para crear formas avanzadas de contenido. En el manual encontraras toda la descripción de esta tecnología, el cual se divide en tres partes: dimensiones (1), herammientas (2) y secciones (3). 
 
 **[Caso practico](https://github.com/Datawheel/training/wiki/Caso-pr%C3%A1ctico:-%C2%BFC%C3%B3mo-crear-una-secci%C3%B3n-en-la-p%C3%A1gina-web%3F)**
 
