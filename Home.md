@@ -1,5 +1,5 @@
 ## Documentación y entrenamiento de las herramientas desarrolladas por Datawheel
-Datawheel en el paso del tiempo ha ido desarrollando sus propias tecnologias, en este wiki te presentaremos un manual de aprendizaje para 3 de ellas, las cuales son Tesseract UI, Content Management System (CMS) y Bamboo. El objetivo de esta documentación es que sea util para el entrenamiento de desarrolladores internos o externos de la empresa. Si esta es la primera ocasión que escuchas sobre las plataformas desarrolladas por Datawheel, te recomendamos comenzar explorando los siguientes sitios: [DataUSA](https://datausa.io), [OEC](https://oec.world), [DataMexico](https://datamexico.org), donde podras ver los diferentes perfiles y secciones de las plataformas. 
+En este wiki te presentaremos un manual de aprendizaje para 3 tecnologías creadas por Datawheel: Tesseract UI, Content Management System (CMS), y Bamboo. El objetivo de esta documentación es que sea util para el entrenamiento de desarrolladores internos o externos de la empresa. Si esta es la primera ocasión que escuchas sobre las plataformas desarrolladas por Datawheel, te recomendamos comenzar explorando los siguientes sitios: [DataUSA](https://datausa.io), [OEC](https://oec.world), [DataMexico](https://datamexico.org), donde podras ver los diferentes perfiles y secciones de las plataformas. 
 
 ##  Navegación rápida 
 
