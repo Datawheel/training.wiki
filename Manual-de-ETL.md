@@ -23,3 +23,7 @@ En este ejemplo se explica en detalle cada uno de los pasos necesarios para el p
 3. [El Modelo Relacional](https://github.com/Datawheel/training/blob/main/ETL/03_El_Modelo_Relacional.md)
 4. [El Pipeline de Bamboo](https://github.com/Datawheel/training/blob/main/ETL/04_Pipeline_Bamboo.md)
 5. [El Esquema de Tesseract](https://github.com/Datawheel/training/blob/main/ETL/05_Esquema_Tesseract.md)
+
+---
+
+Si tienes preguntas, puedes enviarme un correo a mauricio@datawheel.us o enviarme un mensaje en Slack.
