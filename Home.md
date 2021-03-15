@@ -8,6 +8,6 @@ Este wiki está diseñado como material de aprendizaje para tres de las herramie
 Descripción y proceso de construcción de las plataformas 
 
 ### [Documentación ](https://github.com/Datawheel/training-/wiki/Documentación) 
-Manual ETL, [Manual Tesseract UI](https://github.com/Datawheel/training/wiki/Manual-Tesseract-UI), y [Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS).
+[Manual de ETL](https://github.com/Datawheel/training/wiki/Manual-de-ETL), [Manual Tesseract UI](https://github.com/Datawheel/training/wiki/Manual-Tesseract-UI), y [Manual CMS](https://github.com/Datawheel/training-/wiki/Manual-CMS).
 
 Para mayor información sobre la empresa, te invitamos a conocer el sitio oficial [Datawheel](https://www.datawheel.us).
