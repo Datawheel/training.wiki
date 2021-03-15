@@ -16,10 +16,10 @@ Existen diversos requerimientos para cada parte del software con el que se traba
 
 ## Ejemplo de ETL: Datos de Perú
 
-En este ejemplo se explica en detalle cada uno de los pasos necesarios para el proceso de ETL usando un conjunto de datos de Perú.
+En este ejemplo se explica en detalle cada uno de los pasos necesarios para el proceso de ETL usando un conjunto de datos de Perú. Este repositorio fue creado antes de estandarizar el proceso con Docker, se sugiere configurar un entorno local con Docker para que todo funcione bien.
 
-1. [Análisis Exploratorio de Datos]()
-2. [Transformaciones Tidy]()
-3. [El Modelo Relacional]()
-4. [El Pipeline de Bamboo]()
-5. [El Esquema de Tesseract]()
+1. [Análisis Exploratorio de Datos](https://github.com/Datawheel/training/blob/main/ETL/01_AED.md)
+2. [Transformaciones Tidy](https://github.com/Datawheel/training/blob/main/ETL/02_Transformaciones_Tidy.md)
+3. [El Modelo Relacional](https://github.com/Datawheel/training/blob/main/ETL/03_El_Modelo_Relacional.md)
+4. [El Pipeline de Bamboo](https://github.com/Datawheel/training/blob/main/ETL/04_Pipeline_Bamboo.md)
+5. [El Esquema de Tesseract](https://github.com/Datawheel/training/blob/main/ETL/05_Esquema_Tesseract.md)
